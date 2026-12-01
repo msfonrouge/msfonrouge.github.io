@@ -81,6 +81,8 @@ footer { padding: 72px 0 56px; color: var(--faint); font: 14px var(--sans); }
   header { padding: 18px 0; }
   header .wide { padding: 0 16px; flex-direction: column; gap: 4px; }
   nav { gap: 18px; }
+  /* The language link sits on the name line, so the moon is never behind it */
+  nav .lang { position: absolute; right: 16px; top: 18px; font-size: 14px; }
   /* Tall enough that the scene uses its portrait layout (width / height < .85), so the fire stays big and clear of the fade */
   .scene { height: 480px; }
   .scene::after { height: 14%; }
@@ -110,7 +112,7 @@ nav a { padding: 12px 8px; margin: -12px -8px; }
       <a href="#projects">Proyectos</a>
       <a href="#writing">Escritos</a>
       <a href="#elsewhere">En otros lados</a>
-      <a href="../" lang="en" hreflang="en">EN</a>
+      <a class="lang" href="../" lang="en" hreflang="en">EN</a>
     </nav>
   </div>
 </header>
