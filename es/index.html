@@ -42,9 +42,9 @@ header a { pointer-events: auto; text-decoration: none; }
 .name { font-size: 17px; color: rgba(233,227,216,.85); }
 nav { display: flex; gap: 22px; font: 14px var(--sans); color: rgba(233,227,216,.75); }
 
-.scene { position: relative; height: 60vh; height: 60svh; min-height: 360px; background: #0a0e1b; }
+.scene { position: relative; height: 50vh; height: 50svh; min-height: 420px; background: #0a0e1b; }
 .scene iframe { display: block; width: 100%; height: 100%; border: 0; }
-.scene::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 28%; background: linear-gradient(to bottom, transparent, var(--night)); pointer-events: none; }
+.scene::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 20%; background: linear-gradient(to bottom, transparent, var(--night)); pointer-events: none; }
 
 .intro { padding: 12px 0 8px; }
 h1 { font-weight: 400; font-size: 40px; line-height: 1.2; margin-bottom: 22px; }
@@ -82,7 +82,7 @@ footer { padding: 72px 0 56px; color: var(--faint); font: 14px var(--sans); }
   header .wide { padding: 0 16px; flex-direction: column; gap: 4px; }
   nav { gap: 18px; }
   /* Tall enough that the scene uses its portrait layout (width / height < .85), so the fire stays big and clear of the fade */
-  .scene { height: 66vh; height: 66svh; min-height: 480px; }
+  .scene { height: 480px; }
   .scene::after { height: 14%; }
   h1 { font-size: 29px; }
   .row { flex-direction: column; gap: 0; }
