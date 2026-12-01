@@ -5,6 +5,7 @@ Personal site of Maximo Segundo Fonrouge. GitHub Pages publishes the `main` bran
 - The site lives at the root. Its live address is https://msfonrouge.com/ (custom domain since 2026-11-24, file `CNAME`; DNS in Cloudflare, records "DNS only"). msfonrouge.github.io redirects there.
 - `new/index.html` only redirects to the home. The `/new/` link was shared before the move, so keep it.
 - `scene/index.html` is the scene at the top of the home: a painted beach fogón in Canvas2D, shown in an `<iframe>`. Its source is `lab/style-painted/` (not published).
+- `es/index.html` is the home in Spanish (since 2026-12-01). It must match the English home: a change to one goes to the other. Its links use `../`. Articles stay in English for now.
 - `writing/<slug>/index.html` holds one article each, in prose with a date. The home has Projects, Writing and Elsewhere.
 - `img/og.jpg` is the link preview image (1200×630), a still of the scene. Every page has `og:` tags that point to it. A new post needs the same tags.
 - The Email link builds `hello@msfonrouge.com` on click, so bots do not read it from the page.
@@ -12,7 +13,7 @@ Personal site of Maximo Segundo Fonrouge. GitHub Pages publishes the `main` bran
 
 ## Rules
 
-- Write in English. Keep the tone calm and personal, like felixrieseberg.com. No sales language.
+- Write in English, except `es/index.html`. Keep the tone calm and personal, like felixrieseberg.com. No sales language.
 - Each page is one HTML file with inline CSS. No frameworks.
 - Check every change at 390 px and 1440 px wide. There must be no sideways scroll.
 - The site is a personal site, not a work portfolio. No CV. Every number must come from real records. Do not name the client business or say the work was for one client.

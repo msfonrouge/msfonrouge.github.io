@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maximo Segundo Fonrouge</title>
+<meta name="description" content="Maximo Segundo Fonrouge hace software en Buenos Aires, y escribe sobre lo que funciona y lo que se rompe.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maximo Segundo Fonrouge">
+<meta property="og:title" content="Maximo Segundo Fonrouge">
+<meta property="og:description" content="Maximo Segundo Fonrouge hace software en Buenos Aires, y escribe sobre lo que funciona y lo que se rompe.">
+<meta property="og:url" content="https://msfonrouge.com/es/">
+<meta property="og:locale" content="es_AR">
+<meta property="og:image" content="https://msfonrouge.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un fogón pintado en una playa de noche, con una guitarra en la arena">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="es" href="https://msfonrouge.com/es/">
+<link rel="alternate" hreflang="en" href="https://msfonrouge.com/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500&display=swap"></noscript>
+<style>
+:root {
+  --night: #0e0f13; --text: #e9e3d8; --soft: #cfc8bc; --muted: #a39b8f; --faint: #6c665c;
+  --line: #24252c; --ember: #f0a868;
+  --serif: "Newsreader", Georgia, serif; --sans: "Inter", system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--night); color: var(--text); font: 20px/1.6 var(--serif); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: inherit; text-decoration-color: var(--faint); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-color: var(--ember); color: #fff; }
+.col { max-width: 640px; margin: 0 auto; padding: 0 24px; }
+
+header { position: absolute; top: 0; left: 0; right: 0; z-index: 2; padding: 26px 0; pointer-events: none; }
+header .wide { max-width: 1200px; margin: 0 auto; padding: 0 28px; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+header a { pointer-events: auto; text-decoration: none; }
+.name { font-size: 17px; color: rgba(233,227,216,.85); }
+nav { display: flex; gap: 22px; font: 14px var(--sans); color: rgba(233,227,216,.75); }
+
+.scene { position: relative; height: 60vh; height: 60svh; min-height: 360px; background: #0a0e1b; }
+.scene iframe { display: block; width: 100%; height: 100%; border: 0; }
+.scene::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 28%; background: linear-gradient(to bottom, transparent, var(--night)); pointer-events: none; }
+
+.intro { padding: 12px 0 8px; }
+h1 { font-weight: 400; font-size: 40px; line-height: 1.2; margin-bottom: 22px; }
+.intro p { color: var(--soft); }
+p + p { margin-top: 16px; }
+
+section { padding: 56px 0 8px; }
+h2 { font: 500 12px var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px; }
+
+.list { list-style: none; }
+.list li { border-top: 1px solid var(--line); }
+.list li:last-child { border-bottom: 1px solid var(--line); }
+.list li > a, .list li > div { display: block; padding: 16px 0; text-decoration: none; }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
+.row .when { font: 14px var(--sans); color: var(--faint); white-space: nowrap; }
+.list .desc { color: var(--muted); font-size: 17px; margin-top: 2px; }
+.list .reads { font: 14px/1.5 var(--sans); color: var(--faint); margin-top: 8px; }
+.list .desc a, .list .reads a { color: var(--soft); }
+.list a:hover .title { color: #fff; text-decoration: underline; text-decoration-color: var(--ember); }
+.list a.t { text-decoration: none; }
+/* A project block with a site is clickable as a whole: the title link covers the block, inner links stay on top */
+.list li > div { position: relative; }
+.list a.t::after { content: ""; position: absolute; inset: 0; }
+.list .desc a, .list .reads a { position: relative; z-index: 1; }
+.list li:has(a.t):hover .title { color: #fff; text-decoration: underline; text-decoration-color: var(--ember); }
+
+.note { font: 14px var(--sans); color: var(--faint); margin: -8px 0 16px; }
+.elsewhere { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+footer { padding: 72px 0 56px; color: var(--faint); font: 14px var(--sans); }
+
+@media (max-width: 640px) {
+  body { font-size: 18px; }
+  .col { padding: 0 16px; }
+  header { padding: 18px 0; }
+  header .wide { padding: 0 16px; flex-direction: column; gap: 4px; }
+  nav { gap: 18px; }
+  /* Tall enough that the scene uses its portrait layout (width / height < .85), so the fire stays big and clear of the fade */
+  .scene { height: 66vh; height: 66svh; min-height: 480px; }
+  .scene::after { height: 14%; }
+  h1 { font-size: 29px; }
+  .row { flex-direction: column; gap: 0; }
+}
+
+/* Writing, grouped by year */
+.year-group { display: grid; grid-template-columns: 72px 1fr; gap: 0 16px; border-top: 1px solid var(--line); padding: 14px 0; }
+.year-group:last-child { border-bottom: 1px solid var(--line); }
+.year { font: 14px/2.1 var(--sans); color: var(--faint); }
+.posts { list-style: none; }
+.posts a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 5px 0; text-decoration: none; }
+.posts .when { font: 14px var(--sans); color: var(--faint); white-space: nowrap; }
+.posts a:hover .title { color: #fff; text-decoration: underline; text-decoration-color: var(--ember); }
+@media (max-width: 640px) { .year-group { grid-template-columns: 1fr; } .year { line-height: 1.6; margin-bottom: 2px; } }
+.nowrap { white-space: nowrap; }
+nav a { padding: 12px 8px; margin: -12px -8px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wide">
+    <a class="name" href="#top">Maximo Segundo Fonrouge</a>
+    <nav>
+      <a href="#projects">Proyectos</a>
+      <a href="#writing">Escritos</a>
+      <a href="#elsewhere">En otros lados</a>
+      <a href="../" lang="en" hreflang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<div class="scene" id="top">
+  <iframe src="../scene/" title="Un fogón pintado en una playa de noche" allow="accelerometer; gyroscope"></iframe>
+</div>
+
+<main class="col">
+
+  <div class="intro">
+    <h1>Hola, soy<br><span class="nowrap">Maximo Segundo Fonrouge.</span></h1>
+    <p>Hago software en Buenos Aires. Casi siempre arranca con un problema real de un negocio: un stock que nunca cierra, un presupuesto que tarda días en salir, una factura que nadie cargó.</p>
+    <p>Estos días estoy probando mucho con IA. Acá escribo sobre lo que funciona, lo que se rompe y lo que haría distinto.</p>
+    <p>Si algo en tu negocio no cierra, me interesa escucharlo: <a href="#" class="mail" data-u="hello" data-d="msfonrouge.com">escribime</a>.</p>
+  </div>
+
+  <section id="projects">
+    <h2>Proyectos</h2>
+    <ul class="list">
+      <li><div><div class="row"><span class="title">Implementación de Odoo ERP</span></div>
+        <p class="desc">Implementé Odoo, una alternativa open source a SAP, para un negocio en crecimiento y lo extendí: facturas, stock, costos y presupuestos, con automatizaciones y un sistema propio encima.</p>
+        <p class="reads">Historias: <a href="../writing/missing-invoices/">facturas</a> · <a href="../writing/the-potato/">costos</a> · <a href="../writing/stock-in-transit/">stock</a> · <a href="../writing/one-click-proposals/">presupuestos</a></p></div></li>
+      <li><div><div class="row"><a class="t" href="https://tallyfork.com" target="_blank" rel="noopener"><span class="title">Tallyfork</span></a></div>
+        <p class="desc">Costeo de recetas para restaurantes y caterings: ingredientes, recetas, menús y el costo real de un plato.</p>
+        <p class="reads"><a href="https://tallyfork.com" target="_blank" rel="noopener">tallyfork.com ↗</a></p></div></li>
+      <li><div><div class="row"><a class="t" href="https://picaporte.com.ar" target="_blank" rel="noopener"><span class="title">Picaporte</span></a><span class="when">Beta privada</span></div>
+        <p class="desc">Software para inmobiliarias: propiedades, todas las consultas en una sola bandeja, visitas y un sitio web para cada inmobiliaria.</p>
+        <p class="reads"><a href="https://picaporte.com.ar" target="_blank" rel="noopener">picaporte.com.ar ↗</a></p></div></li>
+      <li><div><div class="row"><a class="t" href="https://alzaprima.com" target="_blank" rel="noopener"><span class="title">Alzaprima</span></a><span class="when">Beta privada</span></div>
+        <p class="desc">Un asistente que atiende clientes por WhatsApp las 24 horas, manda presupuestos, agenda turnos y hace el seguimiento de cada cliente.</p>
+        <p class="reads"><a href="https://alzaprima.com" target="_blank" rel="noopener">alzaprima.com ↗</a> · <a href="https://alzaprima.com/demo" target="_blank" rel="noopener">Probá la demo ↗</a> · Historia: <a href="../writing/answer-in-minutes/">Una respuesta mientras al cliente todavía le importa</a></p></div></li>
+      <li><div><div class="row"><a class="t" href="https://vistoclock.com" target="_blank" rel="noopener"><span class="title">Vistoclock</span></a></div>
+        <p class="desc">Asistencia con la cara. Cada empleado acepta y se registra una vez, y una tablet en la puerta marca entradas y salidas. Las fotos nunca salen del dispositivo.</p>
+        <p class="reads"><a href="https://vistoclock.com" target="_blank" rel="noopener">vistoclock.com ↗</a></p></div></li>
+    </ul>
+  </section>
+
+  <section id="writing">
+    <h2>Escritos</h2>
+    <p class="note">Por ahora, los textos están en inglés.</p>
+    <div class="year-group"><div class="year">2026</div>
+    <ul class="posts">
+      <li><a href="../writing/hidden-spam/"><span class="title">Spam escondido en un formulario oficial</span><time class="when" datetime="2026-11-24">Nov</time></a></li>
+      <li><a href="../writing/a-week-of-patches/"><span class="title">Una semana de parches</span><time class="when" datetime="2026-11-21">Nov</time></a></li>
+      <li><a href="../writing/where-the-hours-go/"><span class="title">A dónde se van las horas</span><time class="when" datetime="2026-11-05">Nov</time></a></li>
+      <li><a href="../writing/answer-in-minutes/"><span class="title">Una respuesta mientras al cliente todavía le importa</span><time class="when" datetime="2026-11-03">Nov</time></a></li>
+      <li><a href="../writing/stock-in-transit/"><span class="title">Stock que salió y nunca llegó</span><time class="when" datetime="2026-09-15">Sep</time></a></li>
+      <li><a href="../writing/the-potato/"><span class="title">La papa que costaba dieciséis veces su precio</span><time class="when" datetime="2026-09-08">Sep</time></a></li>
+      <li><a href="../writing/one-click-proposals/"><span class="title">Mandar un presupuesto en un clic</span><time class="when" datetime="2026-09-07">Sep</time></a></li>
+      <li><a href="../writing/missing-invoices/"><span class="title">Faltaba la mitad de las facturas</span><time class="when" datetime="2026-09-06">Sep</time></a></li>
+      <li><a href="../writing/sales-control-room/"><span class="title">Una sala de control para la venta en frío</span><time class="when" datetime="2026-05-28">May</time></a></li>
+    </ul></div>
+    <div class="year-group"><div class="year">2025</div>
+    <ul class="posts">
+      <li><a href="../writing/the-first-message/"><span class="title">Un bot que manda el primer mensaje</span><time class="when" datetime="2025-04-22">Abr</time></a></li>
+    </ul></div>
+    <div class="year-group"><div class="year">2024</div>
+    <ul class="posts">
+      <li><a href="../writing/first-automations/"><span class="title">Primeros pasos en un catering</span><time class="when" datetime="2024-10-23">Oct</time></a></li>
+      <li><a href="../writing/what-to-sell/"><span class="title">Qué vender, y a qué precio</span><time class="when" datetime="2024-02-12">Feb</time></a></li>
+    </ul></div>
+    <div class="year-group"><div class="year">2023</div>
+    <ul class="posts">
+      <li><a href="../writing/campaign-reports/"><span class="title">Reportes de campaña sin copiar números</span><time class="when" datetime="2023-10-31">Oct</time></a></li>
+    </ul></div>
+    <div class="year-group"><div class="year">2021</div>
+    <ul class="posts">
+      <li><a href="../writing/speakers-landing/"><span class="title">Una landing para una agencia de oradores</span><time class="when" datetime="2021-06-16">Jun</time></a></li>
+    </ul></div>
+    <div class="year-group"><div class="year">2020</div>
+    <ul class="posts">
+      <li><a href="../writing/first-client-site/"><span class="title">Un sitio web, y las partes que nadie ve</span><time class="when" datetime="2020-11-01">Nov</time></a></li>
+    </ul></div>
+    <div class="year-group"><div class="year">2017</div>
+    <ul class="posts">
+      <li><a href="../writing/selling-game-codes/"><span class="title">Vender códigos de juegos online</span><time class="when" datetime="2017-09-26">Sep</time></a></li>
+    </ul></div>
+  </section>
+
+  <section id="elsewhere">
+    <h2>En otros lados</h2>
+    <div class="elsewhere">
+      <a href="#elsewhere" class="mail" data-u="hello" data-d="msfonrouge.com">Mail</a>
+      <a href="https://github.com/msfonrouge" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/maximo-segundo-fonrouge/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="col">Maximo Segundo Fonrouge · Buenos Aires</div>
+</footer>
+
+<script>
+// La dirección se arma recién al hacer clic, así los bots que leen la página no la ven.
+document.querySelectorAll('a.mail').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  location.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d;
+}));
+</script>
+</body>
+</html>
