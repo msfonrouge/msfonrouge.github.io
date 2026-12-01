@@ -390,7 +390,7 @@ function paintProps(ctx) {
   // objects, with long soft shadows thrown away from the fire
   const cast = (ox, oy, len, wid, k = .24) => { const a = Math.atan2((oy - fy) * 2.2, ox - fx), dx = Math.cos(a), dy = Math.sin(a) * .45, rot = Math.atan2(dy, dx); for (let i = 1; i <= 4; i++) blob(ctx, ox + dx * len * i / 4, oy + dy * len * i / 4, len * .42, wid * (1 - i * .14), [5, 4, 12], k, rot); };
   // the notebook sits close to the fire, so the fade below the scene does not swallow it
-  const nbx = fx - (P ? 84 : 118) * s, nby = fy + (P ? 40 : 16) * s;
+  const nbx = fx - (P ? 104 : 152) * s, nby = fy + (P ? 46 : 22) * s;
   cast(nbx, nby + 4 * s, 46 * s, 10 * s, .3);
   cast(fx + (P ? 112 : 168) * s, fy + (P ? 62 : 30) * s + 12 * s, 110 * s, 30 * s, .26);
   notebook(ctx, nbx, nby, s);
