@@ -45,13 +45,15 @@ article p + p { margin-top:18px; }
 .next a:hover { text-decoration:underline; text-decoration-color:var(--ember); }
 footer { padding:72px 0 56px; color:var(--faint); font:14px var(--sans); }
 @media (max-width:640px) { body { font-size:18px; } .col { padding:0 16px; } .top { padding-top:18px; } article { padding-top:48px; } h1 { font-size:31px; } }
+/* months hidden for now: delete this line to show them */
+.date .month { display: none; }
 </style>
 </head>
 <body>
 <div class="top"><div class="col"><a class="home" href="../../">Maximo Segundo Fonrouge</a><a class="back" href="../../#writing">Writing</a></div></div>
 <main class="col">
 <article>
-<time class="date" datetime="2026-09-08">2026</time>
+<time class="date" datetime="2026-09-08"><span class="month">Sep </span>2026</time>
 <h1>The potato that cost sixteen times its price</h1>
 <p>Potatoes were costing a kitchen sixteen times what the supplier charged. Not in real life: in the system. And because potatoes go into many dishes, the error was in 65 recipes. A portion of fries came out at more than fifteen times its real cost.</p>
 <p>The cause was simple. Suppliers bill by the bag or by the box. The system read those lines as if they were per kilo or per unit. One bag became one kilo, and the price per kilo went through the roof.</p>

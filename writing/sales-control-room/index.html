@@ -45,13 +45,15 @@ article p + p { margin-top:18px; }
 .next a:hover { text-decoration:underline; text-decoration-color:var(--ember); }
 footer { padding:72px 0 56px; color:var(--faint); font:14px var(--sans); }
 @media (max-width:640px) { body { font-size:18px; } .col { padding:0 16px; } .top { padding-top:18px; } article { padding-top:48px; } h1 { font-size:31px; } }
+/* months hidden for now: delete this line to show them */
+.date .month { display: none; }
 </style>
 </head>
 <body>
 <div class="top"><div class="col"><a class="home" href="../../">Maximo Segundo Fonrouge</a><a class="back" href="../../#writing">Writing</a></div></div>
 <main class="col">
 <article>
-<time class="date" datetime="2026-05-28">2026</time>
+<time class="date" datetime="2026-05-28"><span class="month">May </span>2026</time>
 <h1>A control room for outbound sales</h1>
 <p>A small sales consultancy runs outbound campaigns for other companies. Their clients kept asking the same things: who are we writing to, what are we saying, and is it working?</p>
 <p>The obvious idea was to build a tool that sends the emails. I chose not to. Email providers already do sending well, and they are strict about it. The real gap was clarity, not another sending engine.</p>

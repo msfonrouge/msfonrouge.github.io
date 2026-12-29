@@ -6,7 +6,7 @@
 <title>The dashboard was stuck in January · Maximo Segundo Fonrouge</title>
 <meta name="description" content="A marketing team had a dashboard with old numbers. I wrote a program that keeps it up to date, and gave it to them.">
 <meta property="og:type" content="article">
-<meta property="article:published_time" content="2023-10-31">
+<meta property="article:published_time" content="2023-05-09">
 <meta property="og:site_name" content="Maximo Segundo Fonrouge">
 <meta property="og:title" content="The dashboard was stuck in January">
 <meta property="og:description" content="A marketing team had a dashboard with old numbers. I wrote a program that keeps it up to date, and gave it to them.">
@@ -45,13 +45,15 @@ article p + p { margin-top:18px; }
 .next a:hover { text-decoration:underline; text-decoration-color:var(--ember); }
 footer { padding:72px 0 56px; color:var(--faint); font:14px var(--sans); }
 @media (max-width:640px) { body { font-size:18px; } .col { padding:0 16px; } .top { padding-top:18px; } article { padding-top:48px; } h1 { font-size:31px; } }
+/* months hidden for now: delete this line to show them */
+.date .month { display: none; }
 </style>
 </head>
 <body>
 <div class="top"><div class="col"><a class="home" href="../../">Maximo Segundo Fonrouge</a><a class="back" href="../../#writing">Writing</a></div></div>
 <main class="col">
 <article>
-<time class="date" datetime="2023-10-31">2023</time>
+<time class="date" datetime="2023-05-09"><span class="month">May </span>2023</time>
 <h1>The dashboard was stuck in January</h1>
 <p>It was May, and a marketing team was looking at a dashboard of their email campaigns. The last numbers on it were from January. They needed it up to date on the first working day of every month.</p>
 <p>There was another problem. Before a campaign went out, people sent themselves test emails, and those tests were being counted as real campaigns.</p>

@@ -45,13 +45,15 @@ article p + p { margin-top:18px; }
 .next a:hover { text-decoration:underline; text-decoration-color:var(--ember); }
 footer { padding:72px 0 56px; color:var(--faint); font:14px var(--sans); }
 @media (max-width:640px) { body { font-size:18px; } .col { padding:0 16px; } .top { padding-top:18px; } article { padding-top:48px; } h1 { font-size:31px; } }
+/* months hidden for now: delete this line to show them */
+.date .month { display: none; }
 </style>
 </head>
 <body>
 <div class="top"><div class="col"><a class="home" href="../../">Maximo Segundo Fonrouge</a><a class="back" href="../../#writing">Writing</a></div></div>
 <main class="col">
 <article>
-<time class="date" datetime="2024-10-07">2024</time>
+<time class="date" datetime="2024-10-07"><span class="month">Oct </span>2024</time>
 <h1>Thousands of messages a day, without the clicking</h1>
 <p>A sales team in London was writing to companies by hand. Open the page, click the message button, paste the text, send, note it down. Next one. It was a very tedious job, and they wanted to do it thousands of times a day, so they asked for help.</p>
 <p>I built them a bot. It did the whole round on its own. It took the companies from the team's lead spreadsheet, opened each page, wrote the message, sent it and went on to the next one.</p>

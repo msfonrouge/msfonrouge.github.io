@@ -45,13 +45,15 @@ article p + p { margin-top:18px; }
 .next a:hover { text-decoration:underline; text-decoration-color:var(--ember); }
 footer { padding:72px 0 56px; color:var(--faint); font:14px var(--sans); }
 @media (max-width:640px) { body { font-size:18px; } .col { padding:0 16px; } .top { padding-top:18px; } article { padding-top:48px; } h1 { font-size:31px; } }
+/* months hidden for now: delete this line to show them */
+.date .month { display: none; }
 </style>
 </head>
 <body>
 <div class="top"><div class="col"><a class="home" href="../../">Maximo Segundo Fonrouge</a><a class="back" href="../../#writing">Writing</a></div></div>
 <main class="col">
 <article>
-<time class="date" datetime="2026-11-21">2026</time>
+<time class="date" datetime="2026-11-21"><span class="month">Nov </span>2026</time>
 <h1>A week of patches</h1>
 <p>I run a few servers myself: small virtual machines that keep a business's ERP, its web pages and my own apps online. Nobody else watches them. So when a security flaw comes out, the job is mine.</p>
 <p>In November, several came out at once.</p>

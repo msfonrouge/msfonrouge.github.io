@@ -45,13 +45,15 @@ article p + p { margin-top:18px; }
 .next a:hover { text-decoration:underline; text-decoration-color:var(--ember); }
 footer { padding:72px 0 56px; color:var(--faint); font:14px var(--sans); }
 @media (max-width:640px) { body { font-size:18px; } .col { padding:0 16px; } .top { padding-top:18px; } article { padding-top:48px; } h1 { font-size:31px; } }
+/* months hidden for now: delete this line to show them */
+.date .month { display: none; }
 </style>
 </head>
 <body>
 <div class="top"><div class="col"><a class="home" href="../../">Maximo Segundo Fonrouge</a><a class="back" href="../../#writing">Writing</a></div></div>
 <main class="col">
 <article>
-<time class="date" datetime="2026-11-24">2026</time>
+<time class="date" datetime="2026-11-24"><span class="month">Nov </span>2026</time>
 <h1>Spam hidden in an official form</h1>
 <p>For a family paperwork process I needed a certificate from an Argentine public office. The request is an online form: name, document number, and a fee to pay.</p>
 <p>Before filling it in, I looked at the page source. Hidden inside it there were two blocks of links to casino, betting and escort sites in Turkish. One block was a scrolling element with zero width. The other was simply set to invisible. A visitor sees a normal form. Search engines see the links.</p>

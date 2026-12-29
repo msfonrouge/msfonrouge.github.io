@@ -45,13 +45,15 @@ article p + p { margin-top:18px; }
 .next a:hover { text-decoration:underline; text-decoration-color:var(--ember); }
 footer { padding:72px 0 56px; color:var(--faint); font:14px var(--sans); }
 @media (max-width:640px) { body { font-size:18px; } .col { padding:0 16px; } .top { padding-top:18px; } article { padding-top:48px; } h1 { font-size:31px; } }
+/* months hidden for now: delete this line to show them */
+.date .month { display: none; }
 </style>
 </head>
 <body>
 <div class="top"><div class="col"><a class="home" href="../../">Maximo Segundo Fonrouge</a><a class="back" href="../../#writing">Writing</a></div></div>
 <main class="col">
 <article>
-<time class="date" datetime="2026-09-07">2026</time>
+<time class="date" datetime="2026-09-07"><span class="month">Sep </span>2026</time>
 <h1>Sending a proposal in one click</h1>
 <p>An events team has a button that makes the PDF files for a proposal, and then stops. After that, someone opens WhatsApp, looks for the client, pastes the text and attaches each file by hand. They send about 35 proposals a week.</p>
 <p>I made the button finish the job. Now it sends the text and every PDF to the client on WhatsApp, and leaves a note on the proposal saying it was sent.</p>
