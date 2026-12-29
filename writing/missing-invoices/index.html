@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Half the invoices were missing · Maximo Segundo Fonrouge</title>
-<meta name="description" content="A company had only half of its supplier invoices in its books. Here is how they all got in, and how each step could be undone.">
+<meta name="description" content="The tax authority had 195 invoices. The company had 98. I wrote a program that found the rest.">
 <meta property="og:type" content="article">
 <meta property="article:published_time" content="2026-09-06">
 <meta property="og:site_name" content="Maximo Segundo Fonrouge">
 <meta property="og:title" content="Half the invoices were missing">
-<meta property="og:description" content="A company had only half of its supplier invoices in its books. Here is how they all got in, and how each step could be undone.">
+<meta property="og:description" content="The tax authority had 195 invoices. The company had 98. I wrote a program that found the rest.">
 <meta property="og:url" content="https://msfonrouge.com/writing/missing-invoices/">
 <meta property="og:image" content="https://msfonrouge.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -53,11 +53,11 @@ footer { padding:72px 0 56px; color:var(--faint); font:14px var(--sans); }
 <article>
 <time class="date" datetime="2026-09-06"><span class="month">Sep </span>2026</time>
 <h1>Half the invoices were missing</h1>
-<p>The tax authority keeps a list of every invoice a supplier issues to a company. One month, that list showed 195 purchase invoices. The company's accounting system had 98 of them.</p>
-<p>Nobody was careless. Invoices got into the system only when someone took a photo of the paper copy. If the paper never reached the office, the invoice never reached the books.</p>
-<p>So I stopped depending on the paper. I built a small tool that downloads the official list and compares it, line by line, with the accounting system. For every invoice that is missing, it creates one with the right taxes, and leaves it for a person to review.</p>
-<p>Two details mattered more than the code. First, it finds invoices that were loaded twice, once from the photo and once from the list, and it fixes small rounding differences. Second, every run can be undone with one command. When you change someone's books, the way back is part of the job.</p>
-<p>That month went from 98 of 195 invoices to 195 of 195, and the total matched the tax authority exactly. Next month, I can simply run it again.</p>
+<p>A company wanted to know what it was really spending. In August the tax authority had 195 invoices from its suppliers. The company's own system had 98.</p>
+<p>Invoices got in when someone took a photo of the paper. If the paper got lost on the way, so did the invoice.</p>
+<p>So I stopped depending on the paper. I wrote a program that took the official list, compared it with the system and added every invoice that was missing, with its taxes, ready for a person to review. It also found the ones that had been loaded twice.</p>
+<p>The missing 97 added up to about 21,000 dollars. Once they were in, the system showed 195 of 195, and the total matched the tax authority's.</p>
+<p>With every invoice in, the company could trust its P&amp;L for that month. It showed what they had really spent, and they could count the tax credit on the invoices that had been missing.</p>
 </article>
 <nav class="next"><a href="../../#writing">← All writing</a><a href="../sales-control-room/">Next: Three questions, one place →</a></nav>
 </main>
