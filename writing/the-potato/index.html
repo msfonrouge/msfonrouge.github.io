@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The potato that cost sixteen times its price · Maximo Segundo Fonrouge</title>
-<meta name="description" content="A unit mistake on supplier invoices made the costs of 65 recipes wrong. Finding it and fixing it without touching a single total.">
+<meta name="description" content="The system said a portion of fries cost five and a half dollars to make. The real cost was about 35 cents.">
 <meta property="og:type" content="article">
 <meta property="article:published_time" content="2026-09-08">
 <meta property="og:site_name" content="Maximo Segundo Fonrouge">
 <meta property="og:title" content="The potato that cost sixteen times its price">
-<meta property="og:description" content="A unit mistake on supplier invoices made the costs of 65 recipes wrong. Finding it and fixing it without touching a single total.">
+<meta property="og:description" content="The system said a portion of fries cost five and a half dollars to make. The real cost was about 35 cents.">
 <meta property="og:url" content="https://msfonrouge.com/writing/the-potato/">
 <meta property="og:image" content="https://msfonrouge.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -53,10 +53,11 @@ footer { padding:72px 0 56px; color:var(--faint); font:14px var(--sans); }
 <article>
 <time class="date" datetime="2026-09-08"><span class="month">Sep </span>2026</time>
 <h1>The potato that cost sixteen times its price</h1>
-<p>Potatoes were costing a kitchen sixteen times what the supplier charged. Not in real life: in the system. And because potatoes go into many dishes, the error was in 65 recipes. A portion of fries came out at more than fifteen times its real cost.</p>
-<p>The cause was simple. Suppliers bill by the bag or by the box. The system read those lines as if they were per kilo or per unit. One bag became one kilo, and the price per kilo went through the roof.</p>
-<p>I found it because some recipe costs looked absurd. Then I checked them against what was actually paid that same week. Once the pattern was clear, I wrote a fix that converts bags and boxes into real units without changing any invoice total or tax. It ran first as a test, and every change could be undone.</p>
-<p>In the end, 366 invoice lines on 137 invoices were corrected, and 81 ingredient costs were repaired. The real result is harder to count: recipe costs became numbers people could use to set prices again.</p>
+<p>According to the system, a portion of fries cost a restaurant kitchen about five and a half dollars to make. The real cost was about 35 cents.</p>
+<p>The problem was the potato. The supplier sold it by the bag, and the system read each bag as one kilo. So a kilo of potatoes cost sixteen times what the kitchen really paid, and that price went into 65 recipes. In one burger, half the cost was potato.</p>
+<p>It wasn't only potatoes. Anything that came in a bag or a box could have the same mistake.</p>
+<p>I wrote a program that found those lines and turned bags and boxes into real kilos and units, without touching what had been paid. It corrected 366 lines on 137 invoices, and the cost of 81 ingredients.</p>
+<p>The kitchen could trust the cost of its dishes again, and use it to set prices.</p>
 </article>
 <nav class="next"><a href="../../#writing">← All writing</a><a href="../one-click-proposals/">Next: Sending a proposal in one click →</a></nav>
 </main>
